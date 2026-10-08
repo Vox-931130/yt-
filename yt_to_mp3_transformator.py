@@ -6,14 +6,14 @@ from yt_dlp import YoutubeDL
 # =========================
 # Configuration
 # =========================
-OUTPUT_DIR = Path(r"C:\AI\05_Yt_to_mp3\music_storage")
+OUTPUT_DIR = Path(r"C:\AI\05_Yt_to_mp3\music_storage") #更改為mp3檔案存放位置
 ARCHIVE_FILE = OUTPUT_DIR / "download_archive.txt"
 
 AUDIO_FORMAT = "mp3"
 AUDIO_QUALITY = "192"
 
 # 請確保這個資料夾路徑正確對應到你的 bin 資料夾
-FFMPEG_PATH = r"C:\AI\05_Yt_to_mp3\ffmpeg-master-latest-win64-gpl-shared\bin"
+FFMPEG_PATH = r"C:\AI\05_Yt_to_mp3\ffmpeg-master-latest-win64-gpl-shared\bin" #更改為ffmpeg解壓縮檔案存放位置
 
 # =========================
 # Utility Functions
